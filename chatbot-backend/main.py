@@ -3,6 +3,8 @@ from sqlalchemy.orm import Session
 import models, database, service, schemas
 from fastapi.middleware.cors import CORSMiddleware
 
+import utils.transport
+import utils.session
 models.Base.metadata.create_all(bind=database.engine)
 
 app = FastAPI()
